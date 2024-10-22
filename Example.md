@@ -1,10 +1,10 @@
 # Simple Example
 
     ------Library
-local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Mapple7777/UI-Librarys/main/UI-1/UI.lua"))()
+  local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/Mapple7777/UI-Librarys/main/UI-1/UI.lua"))()
 
--------Window
-local Window = Library:Create("Example","Game Name")
+  -------Window
+  local Window = Library:Create("Example","Game Name")
 
 ------Tabs
 local Tab1 = Window:Tab("Example",true)
