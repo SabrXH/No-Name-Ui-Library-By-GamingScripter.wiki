@@ -1,0 +1,1 @@
+local Window = Library:Create("Example","By GamingScripter")
